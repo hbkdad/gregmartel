@@ -1,0 +1,468 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Contact — Split Rock Drilling Inc.</title>
+<meta name="description" content="Contact Split Rock Drilling Inc. to discuss a geothermal or water well drilling project. Timmins, Ontario · 705-288-0102." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+<style>
+  .form-card {
+    background: var(--paper);
+    border: 1px solid var(--rule);
+    padding: clamp(32px, 4vw, 56px);
+  }
+  .field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 24px;
+  }
+  .field label {
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--steel-500);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .field label .req {
+    color: var(--red);
+    font-family: var(--mono);
+    font-size: 11px;
+  }
+  .field input,
+  .field select,
+  .field textarea {
+    background: transparent;
+    border: none;
+    border-bottom: 1.5px solid var(--ink);
+    padding: 10px 0 12px;
+    font-size: 17px;
+    font-family: var(--body);
+    color: var(--ink);
+    outline: none;
+    transition: border-color 0.15s ease;
+    border-radius: 0;
+    -webkit-appearance: none;
+    appearance: none;
+  }
+  .field select {
+    background-image: linear-gradient(45deg, transparent 50%, var(--ink) 50%),
+                      linear-gradient(135deg, var(--ink) 50%, transparent 50%);
+    background-position: calc(100% - 14px) center, calc(100% - 8px) center;
+    background-size: 6px 6px, 6px 6px;
+    background-repeat: no-repeat;
+    padding-right: 28px;
+  }
+  .field textarea {
+    resize: vertical;
+    min-height: 120px;
+    line-height: 1.5;
+  }
+  .field input:focus,
+  .field textarea:focus,
+  .field select:focus {
+    border-color: var(--red);
+  }
+  .field-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+  }
+  @media (max-width: 720px) {
+    .field-row { grid-template-columns: 1fr; gap: 0; }
+  }
+  .form-foot {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    flex-wrap: wrap;
+    border-top: 1px solid var(--rule);
+    padding-top: 24px;
+    margin-top: 12px;
+  }
+  .form-foot p {
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--steel-500);
+    margin: 0;
+  }
+
+  .contact-card {
+    background: var(--paper);
+    border: 1px solid var(--rule);
+    padding: 28px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .contact-card .mono { color: var(--steel-500); }
+  .contact-card .v {
+    font-family: var(--display);
+    font-size: 22px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    line-height: 1.15;
+  }
+  .contact-card .sub {
+    font-size: 14px;
+    color: var(--steel-700);
+    margin-top: 4px;
+  }
+</style>
+</head>
+<body data-screen-label="Contact">
+
+<div class="progressbar" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="site-header__top">
+    <div class="container site-header__top-inner">
+      <div class="site-header__top-left">
+        <span><i class="dot"></i> Licensed &amp; insured well drilling — Timmins &amp; Northern Ontario</span>
+        <span>Timmins, ON · P4N 7E7</span>
+      </div>
+      <div class="site-header__top-right">
+        <span>Owner / Operator · Greg Martel</span>
+      </div>
+    </div>
+  </div>
+  <div class="container site-header__main">
+    <a class="brand" href="index.html" aria-label="Split Rock Drilling Inc.">
+      <span class="brand__mark"><img src="assets/logo.jpg" alt="" /></span>
+      <span class="brand__text">
+        <span class="brand__name">Split Rock Drilling</span>
+        <span class="brand__sub">INC. · TIMMINS, ONTARIO</span>
+      </span>
+    </a>
+    <nav class="site-nav" id="site-nav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="equipment.html">Equipment</a>
+      <a href="resources.html">Resources</a>
+      <a href="contact.html" class="is-active">Contact</a>
+    </nav>
+    <div class="site-header__cta">
+      <div class="phone-block">
+        <span class="phone-block__label">Direct Line</span>
+        <a class="phone-block__num" href="tel:7052880102">705 · 288 · 0102</a>
+      </div>
+      <a class="btn btn--primary btn--magnetic" href="#consult">Request a Quote <i class="arrow"></i></a>
+      <button class="nav-toggle" aria-label="Menu" onclick="document.getElementById('site-nav').classList.toggle('is-open')"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<!-- PAGE HEAD -->
+<section class="pagehead">
+  <div class="container">
+    <div class="pagehead__inner">
+      <div>
+        <div class="breadcrumbs"><a href="index.html">Split Rock</a> <span>/</span> Contact</div>
+        <span class="eyebrow eyebrow--light">05 — Contact</span>
+        <h1 class="pagehead__title" style="margin-top:24px;" data-reveal-mask><span data-mask>Have a drilling<br/>project to discuss?</span></h1>
+      </div>
+      <div class="pagehead__lede">
+        <p>Contact Split Rock Drilling Inc. to talk through scope, site conditions, and scheduling. The fastest route to a quote is a direct conversation.</p>
+        <div style="margin-top:28px; display:flex; flex-direction:column; gap:6px;">
+          <span class="mono" style="color:var(--steel-300);">Direct Line · Greg Martel</span>
+          <a href="tel:7052880102" style="font-family:var(--display); font-size:36px; letter-spacing:0.03em; color:#fff;">705 · 288 · 0102</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT CARDS -->
+<section class="section-tight section--paper">
+  <div class="container">
+    <div style="display:grid; grid-template-columns: repeat(4, 1fr); gap:20px;">
+      <div class="contact-card">
+        <span class="mono">01 / Direct Line</span>
+        <a class="v" href="tel:7052880102">705 · 288 · 0102</a>
+        <span class="sub">Greg Martel — Owner / Operator</span>
+      </div>
+      <div class="contact-card">
+        <span class="mono">02 / Mailing</span>
+        <span class="v" style="font-size:18px;">PO Box 513<br/>Stn Main</span>
+        <span class="sub">Timmins, Ontario · P4N 7E7</span>
+      </div>
+      <div class="contact-card">
+        <span class="mono">03 / Region</span>
+        <span class="v" style="font-size:18px;">Northern<br/>Ontario</span>
+        <span class="sub">Based in Timmins · mostly residential. Will travel anywhere for an additional cost.</span>
+      </div>
+      <div class="contact-card">
+        <span class="mono">04 / Email</span>
+        <a class="v" style="font-size:17px; word-break:break-all;" href="mailto:gmartel@splitrockdrilling.com">gmartel@<br/>splitrockdrilling.com</a>
+        <span class="sub">Send project details anytime</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FORM + MAP -->
+<section class="section section--steel" id="consult">
+  <div class="container">
+    <div class="contact-grid" style="display:grid; grid-template-columns: 1.2fr 1fr; gap: clamp(32px, 4vw, 56px); align-items:start;">
+      <!-- FORM -->
+      <div class="form-card">
+        <span class="eyebrow">01 / Free Quote</span>
+        <h2 style="margin-top:18px; font-size:clamp(32px, 3.6vw, 52px);">Tell us<br/>about the project.</h2>
+        <p style="color:var(--steel-700); margin-top:14px; max-width:48ch;">Free, no-obligation quotes. Tell us a bit about your property and what you need — a new well, a pump, well service, or geothermal — and Greg will get back to you.</p>
+
+        <form style="margin-top:36px;" onsubmit="event.preventDefault(); this.querySelector('.form-success').style.display='flex'; this.querySelectorAll('.field, .form-foot').forEach(el=>el.style.display='none');">
+          <div class="field-row">
+            <div class="field">
+              <label>First Name <span class="req">REQ</span></label>
+              <input type="text" required placeholder="Greg" />
+            </div>
+            <div class="field">
+              <label>Last Name <span class="req">REQ</span></label>
+              <input type="text" required placeholder="Martel" />
+            </div>
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label>Company / Property</label>
+              <input type="text" placeholder="Optional — builder, contractor, or property" />
+            </div>
+            <div class="field">
+              <label>Phone <span class="req">REQ</span></label>
+              <input type="tel" required placeholder="705 · 555 · 0000" />
+            </div>
+          </div>
+
+          <div class="field">
+            <label>Email <span class="req">REQ</span></label>
+            <input type="email" required placeholder="name@email.ca" />
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label>Project Type</label>
+              <select>
+                <option>Water well drilling</option>
+                <option>Well pump install / service</option>
+                <option>Well maintenance / inspection</option>
+                <option>Well decommissioning</option>
+                <option>Flow / yield testing</option>
+                <option>Test holes</option>
+                <option>Geothermal drilling</option>
+                <option>Other — please describe</option>
+              </select>
+            </div>
+            <div class="field">
+              <label>Timing</label>
+              <select>
+                <option>Within 30 days</option>
+                <option>Within 60 days</option>
+                <option>Within 90 days</option>
+                <option>This season</option>
+                <option>Next season</option>
+                <option>Flexible / still planning</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field">
+            <label>Project Location</label>
+            <input type="text" placeholder="Site address, nearest community, or general area" />
+          </div>
+
+          <div class="field">
+            <label>Scope &amp; Notes <span class="req">REQ</span></label>
+            <textarea required placeholder="Tell us about your property and what you need — a new well, pump, well service, geothermal, etc. Include site access and timing if you can."></textarea>
+          </div>
+
+          <div class="form-foot">
+            <p>— By submitting, you consent to be contacted about this inquiry.</p>
+            <button type="submit" class="btn btn--primary">Send Inquiry <i class="arrow"></i></button>
+          </div>
+
+          <div class="form-success" style="display:none; flex-direction:column; align-items:flex-start; gap:14px; padding:32px; background:var(--ink); color:var(--bg); border:1px solid var(--ink); margin-top:8px;">
+            <span class="mono" style="color:var(--red);">— INQUIRY RECEIVED</span>
+            <h3 style="color:#fff;">Thanks. We'll be in touch shortly.</h3>
+            <p style="color:rgba(244,242,238,0.7);">For a faster reply, call <a href="tel:7052880102" style="color:#fff; border-bottom:1px solid var(--red);">705 · 288 · 0102</a> directly.</p>
+          </div>
+        </form>
+      </div>
+
+      <!-- MAP + DETAILS -->
+      <div style="display:flex; flex-direction:column; gap:20px;">
+        <!-- Stylized map block -->
+        <div style="background:var(--ink); color:var(--bg); padding:28px; position:relative; overflow:hidden;">
+          <div style="display:flex; justify-content:space-between; align-items:flex-start;">
+            <div>
+              <span class="mono" style="color:var(--steel-300);">MAP · TIMMINS, ON</span>
+              <h3 style="margin-top:8px; color:#fff;">Base Location</h3>
+            </div>
+            <span class="mono" style="color:var(--steel-300);">N · 48.47 · W · 81.33</span>
+          </div>
+
+          <svg viewBox="0 0 500 360" style="margin-top:20px; width:100%; height:auto; display:block;" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <defs>
+              <pattern id="gridc" width="32" height="32" patternUnits="userSpaceOnUse">
+                <path d="M 32 0 L 0 0 0 32" fill="none" stroke="rgba(244,242,238,0.06)" stroke-width="1"/>
+              </pattern>
+            </defs>
+            <rect width="500" height="360" fill="url(#gridc)"/>
+
+            <g stroke="rgba(244,242,238,0.18)" stroke-width="1" fill="none">
+              <path d="M 0 100 L 500 130"/>
+              <path d="M 0 180 L 500 200"/>
+              <path d="M 0 260 L 500 250"/>
+              <path d="M 140 0 L 130 360"/>
+              <path d="M 260 0 L 270 360"/>
+              <path d="M 380 0 L 370 360"/>
+            </g>
+
+            <path d="M 0 195 L 500 215" stroke="rgba(244,242,238,0.35)" stroke-width="2.5" fill="none"/>
+            <text x="20" y="210" font-family="IBM Plex Mono, monospace" font-size="10" fill="rgba(244,242,238,0.55)" letter-spacing="1">HWY 101</text>
+
+            <path d="M 60 0 C 80 80, 90 160, 120 200 C 150 240, 130 320, 180 360" stroke="rgba(60,130,200,0.4)" stroke-width="2" fill="none"/>
+
+            <circle cx="270" cy="200" r="40" fill="rgba(200,22,29,0.1)" stroke="rgba(200,22,29,0.5)" stroke-width="1" stroke-dasharray="3 3"/>
+            <circle cx="270" cy="200" r="8" fill="#c8161d"/>
+            <path d="M 270 200 L 270 165" stroke="#c8161d" stroke-width="2"/>
+            <circle cx="270" cy="160" r="6" fill="#c8161d"/>
+
+            <text x="288" y="158" font-family="Oswald, sans-serif" font-size="14" fill="#fff" letter-spacing="1.5">SPLIT ROCK DRILLING INC.</text>
+            <text x="288" y="174" font-family="IBM Plex Mono, monospace" font-size="10" fill="rgba(244,242,238,0.65)" letter-spacing="1.5">PO BOX 513 STN MAIN · TIMMINS, ON</text>
+          </svg>
+
+          <div style="margin-top:16px; display:flex; justify-content:space-between; border-top:1px solid var(--rule-dark); padding-top:14px;">
+            <span class="mono" style="color:var(--steel-300);"><i class="dot"></i> &nbsp; Base</span>
+            <span class="mono" style="color:var(--steel-300);">Timmins, Ontario · P4N 7E7</span>
+          </div>
+        </div>
+
+        <!-- Office details -->
+        <div style="background:var(--paper); border:1px solid var(--rule); padding:28px;">
+          <span class="eyebrow">02 / Owner / Operator</span>
+          <h3 style="margin-top:14px;">Greg Martel<br/>Founder · Owner / Operator</h3>
+          <div style="margin-top:20px; display:flex; flex-direction:column; gap:0; border-top:1px solid var(--rule);">
+            <div style="display:grid; grid-template-columns: 110px 1fr; gap:16px; padding:14px 0; border-bottom:1px solid var(--rule);">
+              <span class="mono" style="color:var(--steel-500);">Phone</span>
+              <a href="tel:7052880102" style="font-family:var(--display); letter-spacing:.03em;">705 · 288 · 0102</a>
+            </div>
+            <div style="display:grid; grid-template-columns: 110px 1fr; gap:16px; padding:14px 0; border-bottom:1px solid var(--rule);">
+              <span class="mono" style="color:var(--steel-500);">Email</span>
+              <a href="mailto:gmartel@splitrockdrilling.com" style="word-break:break-all;">gmartel@splitrockdrilling.com</a>
+            </div>
+            <div style="display:grid; grid-template-columns: 110px 1fr; gap:16px; padding:14px 0; border-bottom:1px solid var(--rule);">
+              <span class="mono" style="color:var(--steel-500);">Licence</span>
+              <span>Ontario Licensed Well Contractor · WWR&nbsp;#C-8309</span>
+            </div>
+            <div style="display:grid; grid-template-columns: 110px 1fr; gap:16px; padding:14px 0; border-bottom:1px solid var(--rule);">
+              <span class="mono" style="color:var(--steel-500);">Mailing</span>
+              <span>PO Box 513, Stn Main<br/>Timmins, Ontario · P4N 7E7</span>
+            </div>
+            <div style="display:grid; grid-template-columns: 110px 1fr; gap:16px; padding:14px 0; border-bottom:1px solid var(--rule);">
+              <span class="mono" style="color:var(--steel-500);">LinkedIn</span>
+              <a href="https://www.linkedin.com/in/greg-martel-928443247/" target="_blank" rel="noopener">in/greg-martel-928443247</a>
+            </div>
+            <div style="display:grid; grid-template-columns: 110px 1fr; gap:16px; padding:14px 0;">
+              <span class="mono" style="color:var(--steel-500);">Facebook</span>
+              <a href="https://www.facebook.com/profile.php?id=61587663734061" target="_blank" rel="noopener">Split Rock Drilling Inc.</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Quick CTA -->
+        <div style="background:var(--ink); color:var(--bg); padding:28px;">
+          <span class="mono" style="color:var(--red);">— FASTEST RESPONSE</span>
+          <h3 style="color:#fff; margin-top:12px;">Just call.</h3>
+          <p style="color:rgba(244,242,238,0.7); margin-top:10px; font-size:14px;">For active project scoping, a direct call routes faster than a form.</p>
+          <a class="btn btn--primary" href="tel:7052880102" style="margin-top:18px;">705 · 288 · 0102 <i class="arrow"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BANNER -->
+<section class="section--dark" style="padding: 64px 0; border-top:1px solid var(--rule-dark);">
+  <div class="container" style="display:flex; justify-content:space-between; align-items:center; gap:32px; flex-wrap:wrap;">
+    <div>
+      <span class="mono" style="color:var(--red);">— GEOTHERMAL · WATER WELLS · NORTHERN ONTARIO</span>
+      <h3 style="color:#fff; margin-top:10px;">Split Rock Drilling Inc.</h3>
+    </div>
+    <div style="display:flex; gap:14px; flex-wrap:wrap;">
+      <a class="btn btn--ghost-light" href="services.html">View Services <i class="arrow"></i></a>
+      <a class="btn btn--ghost-light" href="equipment.html">View Equipment <i class="arrow"></i></a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="site-footer__grid">
+      <div class="site-footer__brand">
+        <div class="brand">
+          <span class="brand__mark"><img src="assets/logo.jpg" alt="" /></span>
+          <span class="brand__text">
+            <span class="brand__name">Split Rock Drilling</span>
+            <span class="brand__sub">INC. · TIMMINS, ONTARIO</span>
+          </span>
+        </div>
+        <p class="site-footer__about">Licensed &amp; insured water well and geothermal drilling based in Timmins, Ontario. Owner-operated by Greg Martel — 15+ years' experience, every job done in-house.</p>
+        <div style="display:flex; gap:10px; margin-top:20px;">
+          <a href="https://www.facebook.com/profile.php?id=61587663734061" target="_blank" rel="noopener" aria-label="Facebook" style="width:40px; height:40px; border:1px solid var(--rule-dark); display:grid; place-items:center; font-family:var(--display); font-size:13px; letter-spacing:.06em;">FB</a>
+          <a href="https://www.linkedin.com/in/greg-martel-928443247/" target="_blank" rel="noopener" aria-label="LinkedIn" style="width:40px; height:40px; border:1px solid var(--rule-dark); display:grid; place-items:center; font-family:var(--display); font-size:13px; letter-spacing:.06em;">IN</a>
+        </div>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="equipment.html">Equipment</a></li>
+          <li><a href="resources.html">Resources</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="services.html#water-wells">Water well drilling</a></li>
+          <li><a href="services.html#pumps">Pumps &amp; service</a></li>
+          <li><a href="services.html#maintenance">Well maintenance</a></li>
+          <li><a href="services.html#decommissioning">Decommissioning</a></li>
+          <li><a href="services.html#geothermal">Geothermal</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <address class="site-footer__contact">
+          PO Box 513, Stn Main<br/>
+          Timmins, Ontario<br/>
+          P4N 7E7, Canada
+          <strong><a href="tel:7052880102">705 · 288 · 0102</a></strong>
+          <a href="mailto:gmartel@splitrockdrilling.com" style="color:rgba(244,242,238,0.78); display:block; margin-top:12px;">gmartel@splitrockdrilling.com</a>
+        </address>
+      </div>
+    </div>
+    <div class="site-footer__base">
+      <span>© 2026 Split Rock Drilling Inc. — All rights reserved.</span>
+      <span>Greg Martel · Owner / Operator</span>
+    </div>
+  </div>
+</footer>
+
+<script src="enhance.js" defer></script>
+</body>
+</html>

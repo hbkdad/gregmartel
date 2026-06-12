@@ -1,0 +1,469 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Services — Split Rock Drilling Inc.</title>
+<meta name="description" content="Geothermal drilling, water well drilling, residential and rural drilling support, contract drilling, site access support, and field operations across Northern Ontario." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+<style>
+  .svc-row {
+    display: grid;
+    grid-template-columns: 96px 1fr 1.2fr 200px;
+    gap: 32px;
+    padding: 40px 0;
+    border-bottom: 1px solid var(--rule);
+    align-items: start;
+    scroll-margin-top: 140px;
+  }
+  .svc-row:first-of-type { border-top: 1px solid var(--rule); }
+  .svc-row__num {
+    font-family: var(--display);
+    font-size: 52px;
+    font-weight: 600;
+    color: var(--ink);
+    line-height: 1;
+  }
+  .svc-row__title h3 {
+    font-size: clamp(26px, 2.4vw, 38px);
+    line-height: 1;
+  }
+  .svc-row__title .mono {
+    color: var(--red);
+    display: block;
+    margin-bottom: 10px;
+  }
+  .svc-row__body p {
+    color: var(--steel-700);
+    font-size: 15px;
+  }
+  .svc-row__body ul {
+    margin: 16px 0 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .svc-row__body li {
+    font-size: 13px;
+    font-family: var(--mono);
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--steel-700);
+    padding-left: 20px;
+    position: relative;
+  }
+  .svc-row__body li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 7px;
+    width: 10px;
+    height: 1px;
+    background: var(--red);
+  }
+  .svc-row__action {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 14px;
+  }
+  .svc-row__tag {
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--steel-500);
+    border: 1px solid var(--rule);
+    padding: 8px 12px;
+  }
+  @media (max-width: 1024px) {
+    .svc-row {
+      grid-template-columns: 64px 1fr;
+      gap: 20px;
+    }
+    .svc-row__num { font-size: 36px; }
+    .svc-row__body { grid-column: 2 / 3; }
+    .svc-row__action { grid-column: 2 / 3; align-items: flex-start; }
+  }
+</style>
+</head>
+<body data-screen-label="Services">
+
+<div class="progressbar" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="site-header__top">
+    <div class="container site-header__top-inner">
+      <div class="site-header__top-left">
+        <span><i class="dot"></i> Licensed &amp; insured well drilling — Timmins &amp; Northern Ontario</span>
+        <span>Timmins, ON · P4N 7E7</span>
+      </div>
+      <div class="site-header__top-right">
+        <span>Owner / Operator · Greg Martel</span>
+      </div>
+    </div>
+  </div>
+  <div class="container site-header__main">
+    <a class="brand" href="index.html" aria-label="Split Rock Drilling Inc.">
+      <span class="brand__mark"><img src="assets/logo.jpg" alt="" /></span>
+      <span class="brand__text">
+        <span class="brand__name">Split Rock Drilling</span>
+        <span class="brand__sub">INC. · TIMMINS, ONTARIO</span>
+      </span>
+    </a>
+    <nav class="site-nav" id="site-nav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html" class="is-active">Services</a>
+      <a href="equipment.html">Equipment</a>
+      <a href="resources.html">Resources</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="site-header__cta">
+      <div class="phone-block">
+        <span class="phone-block__label">Direct Line</span>
+        <a class="phone-block__num" href="tel:7052880102">705 · 288 · 0102</a>
+      </div>
+      <a class="btn btn--primary btn--magnetic" href="contact.html">Request a Quote <i class="arrow"></i></a>
+      <button class="nav-toggle" aria-label="Menu" onclick="document.getElementById('site-nav').classList.toggle('is-open')"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<!-- PAGE HEAD -->
+<section class="pagehead">
+  <div class="container">
+    <div class="pagehead__inner">
+      <div>
+        <div class="breadcrumbs"><a href="index.html">Split Rock</a> <span>/</span> Services</div>
+        <span class="eyebrow eyebrow--light">03 — Drilling Services</span>
+        <h1 class="pagehead__title" style="margin-top:24px;" data-reveal-mask><span data-mask>Drilling Services<br/>for Northern Ontario.</span></h1>
+      </div>
+      <div class="pagehead__lede">
+        <p>Professional drilling support for geothermal projects, water wells, contractors, and field work across Northern Ontario — planned around real site conditions and delivered with a straightforward contractor approach.</p>
+        <a class="btn btn--ghost-light" href="contact.html" style="margin-top:24px;">Request a Quote <i class="arrow"></i></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES TABLE -->
+<section class="section section--paper">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-head__left">
+        <span class="eyebrow">01 / Capabilities</span>
+        <h2>Seven services.<br/>One contractor.</h2>
+      </div>
+      <div class="section-head__right">
+        <p>Water well drilling is the heart of what we do — for homeowners, farms, and businesses across Northern Ontario. Around it, everything a well needs over its life: pumps, maintenance, testing, and proper decommissioning. All licensed, all done in-house.</p>
+      </div>
+    </div>
+
+    <div>
+      <!-- 01 -->
+      <div class="svc-row" id="water-wells">
+        <div class="svc-row__num">01</div>
+        <div class="svc-row__title">
+          <span class="mono">SVC · WATER WELLS</span>
+          <h3>Water Well<br/>Drilling</h3>
+        </div>
+        <div class="svc-row__body">
+          <p>New drilled water wells for homes, farms, and businesses. Our wells carry a base price that covers everything to 100&nbsp;ft — after that it’s simply by the foot, so you only pay for the depth your water needs.</p>
+          <ul>
+            <li>Residential, rural &amp; commercial</li>
+            <li>Base price incl. casing &amp; grout</li>
+            <li>Development, yield test &amp; sanitization</li>
+            <li>Registered with the Province of Ontario</li>
+          </ul>
+        </div>
+        <div class="svc-row__action">
+          <span class="svc-row__tag">Residential · Rural · Commercial</span>
+          <a class="btn btn--ghost" href="contact.html" style="font-size:13px; padding:14px 20px;">Free Quote <i class="arrow"></i></a>
+        </div>
+      </div>
+
+      <!-- 02 -->
+      <div class="svc-row" id="pumps">
+        <div class="svc-row__num">02</div>
+        <div class="svc-row__title">
+          <span class="mono">SVC · PUMPS</span>
+          <h3>Well Pump<br/>Install &amp; Service</h3>
+        </div>
+        <div class="svc-row__body">
+          <p>Supply, installation, and service of well pumps and pressure systems — sized correctly to your well and your household or operation so you get reliable, clean water at the tap.</p>
+          <ul>
+            <li>Pump supply &amp; installation</li>
+            <li>Pressure system setup</li>
+            <li>Service &amp; troubleshooting</li>
+            <li>Sized to your well</li>
+          </ul>
+        </div>
+        <div class="svc-row__action">
+          <span class="svc-row__tag">Install · Service</span>
+          <a class="btn btn--ghost" href="contact.html" style="font-size:13px; padding:14px 20px;">Free Quote <i class="arrow"></i></a>
+        </div>
+      </div>
+
+      <!-- 03 -->
+      <div class="svc-row" id="maintenance">
+        <div class="svc-row__num">03</div>
+        <div class="svc-row__title">
+          <span class="mono">SVC · MAINTENANCE</span>
+          <h3>Well Maintenance<br/>&amp; Inspection</h3>
+        </div>
+        <div class="svc-row__body">
+          <p>Keep an existing well healthy and producing. We inspect, troubleshoot, and maintain wells to protect water quality and keep flow rates where they should be.</p>
+          <ul>
+            <li>Well inspection</li>
+            <li>Flow &amp; quality troubleshooting</li>
+            <li>Preventative maintenance</li>
+            <li>Older-well assessment</li>
+          </ul>
+        </div>
+        <div class="svc-row__action">
+          <span class="svc-row__tag">Inspection · Upkeep</span>
+          <a class="btn btn--ghost" href="contact.html" style="font-size:13px; padding:14px 20px;">Free Quote <i class="arrow"></i></a>
+        </div>
+      </div>
+
+      <!-- 04 -->
+      <div class="svc-row" id="decommissioning">
+        <div class="svc-row__num">04</div>
+        <div class="svc-row__title">
+          <span class="mono">SVC · DECOMMISSIONING</span>
+          <h3>Well<br/>Decommissioning</h3>
+        </div>
+        <div class="svc-row__body">
+          <p>Properly closing and sealing wells that are no longer in use. Abandoned wells are a contamination risk and a liability — we decommission them to provincial standard.</p>
+          <ul>
+            <li>Unused &amp; abandoned wells</li>
+            <li>Proper sealing &amp; grouting</li>
+            <li>To Ontario standards</li>
+            <li>Documented closure</li>
+          </ul>
+        </div>
+        <div class="svc-row__action">
+          <span class="svc-row__tag">Closing old wells</span>
+          <a class="btn btn--ghost" href="contact.html" style="font-size:13px; padding:14px 20px;">Free Quote <i class="arrow"></i></a>
+        </div>
+      </div>
+
+      <!-- 05 -->
+      <div class="svc-row" id="flow-testing">
+        <div class="svc-row__num">05</div>
+        <div class="svc-row__title">
+          <span class="mono">SVC · FLOW TESTING</span>
+          <h3>Flow &amp;<br/>Yield Testing</h3>
+        </div>
+        <div class="svc-row__body">
+          <p>Measuring how much water a well actually produces. Essential for new wells, real-estate transactions, and confirming a well can meet the demand placed on it.</p>
+          <ul>
+            <li>Well yield measurement</li>
+            <li>New-well verification</li>
+            <li>Real-estate / sale testing</li>
+            <li>Documented results</li>
+          </ul>
+        </div>
+        <div class="svc-row__action">
+          <span class="svc-row__tag">Output · Verification</span>
+          <a class="btn btn--ghost" href="contact.html" style="font-size:13px; padding:14px 20px;">Free Quote <i class="arrow"></i></a>
+        </div>
+      </div>
+
+      <!-- 06 -->
+      <div class="svc-row" id="test-holes">
+        <div class="svc-row__num">06</div>
+        <div class="svc-row__title">
+          <span class="mono">SVC · TEST HOLES</span>
+          <h3>Test<br/>Holes</h3>
+        </div>
+        <div class="svc-row__body">
+          <p>Exploratory drilling to investigate ground and water conditions before committing to a full well or a build. A smart first step on unproven sites.</p>
+          <ul>
+            <li>Site investigation</li>
+            <li>Ground-condition review</li>
+            <li>Water-bearing assessment</li>
+            <li>Informs well placement</li>
+          </ul>
+        </div>
+        <div class="svc-row__action">
+          <span class="svc-row__tag">Investigation</span>
+          <a class="btn btn--ghost" href="contact.html" style="font-size:13px; padding:14px 20px;">Free Quote <i class="arrow"></i></a>
+        </div>
+      </div>
+
+      <!-- 07 -->
+      <div class="svc-row" id="geothermal">
+        <div class="svc-row__num">07</div>
+        <div class="svc-row__title">
+          <span class="mono">SVC · GEOTHERMAL</span>
+          <h3>Geothermal<br/>Drilling</h3>
+        </div>
+        <div class="svc-row__body">
+          <p>Vertical bore drilling for residential and commercial geothermal (ground-loop) heating and cooling systems — drilled cleanly and to spec for your loop installer.</p>
+          <ul>
+            <li>Vertical ground loops</li>
+            <li>Residential &amp; commercial</li>
+            <li>Coordinated with your installer</li>
+            <li>Clean, to-spec bores</li>
+          </ul>
+        </div>
+        <div class="svc-row__action">
+          <span class="svc-row__tag">Ground loops</span>
+          <a class="btn btn--ghost" href="contact.html" style="font-size:13px; padding:14px 20px;">Free Quote <i class="arrow"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- WHAT'S INCLUDED -->
+    <div style="margin-top:72px;" id="whats-included">
+      <div class="section-head" style="margin-bottom:32px;">
+        <div class="section-head__left">
+          <span class="eyebrow">02 / What's Included</span>
+          <h2>Every well, done<br/>start to finish.</h2>
+        </div>
+        <div class="section-head__right">
+          <p>Our water well base price isn't just a hole in the ground. It covers the full process to 100&nbsp;ft — the work that makes a well safe, legal, and ready to use. Past 100&nbsp;ft, you simply pay by the foot.</p>
+        </div>
+      </div>
+      <div class="included">
+        <div class="included__row"><span class="included__tick"></span><span class="included__text"><strong>Casing</strong><span>Steel or PVC casing installed to protect the well</span></span></div>
+        <div class="included__row"><span class="included__tick"></span><span class="included__text"><strong>Drilling to 100&nbsp;ft</strong><span>Base depth included; by the foot beyond</span></span></div>
+        <div class="included__row"><span class="included__tick"></span><span class="included__text"><strong>Grout</strong><span>Proper sealing to keep surface water out</span></span></div>
+        <div class="included__row"><span class="included__tick"></span><span class="included__text"><strong>Development</strong><span>Clearing the well so it produces cleanly</span></span></div>
+        <div class="included__row"><span class="included__tick"></span><span class="included__text"><strong>Yield Test</strong><span>Confirming how much water the well gives</span></span></div>
+        <div class="included__row"><span class="included__tick"></span><span class="included__text"><strong>Sanitization</strong><span>Disinfecting the well before use</span></span></div>
+        <div class="included__row" style="grid-column:1 / -1;"><span class="included__tick"></span><span class="included__text"><strong>Government Registration</strong><span>Your well recorded with the Province of Ontario — handled for you</span></span></div>
+      </div>
+      <p style="margin-top:20px; font-family:var(--mono); font-size:12px; letter-spacing:0.1em; text-transform:uppercase; color:var(--steel-500);">— Exact pricing depends on depth &amp; site. <a href="contact.html" style="color:var(--red);">Get a free quote →</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECT FIT -->
+<section class="section section--steel">
+  <div class="container">
+    <div class="two-col" style="align-items:center;">
+      <div>
+        <span class="eyebrow">02 / Project Fit</span>
+        <h2 style="margin-top:18px;">Start with the site,<br/>scope, and access<br/>requirements.</h2>
+        <p class="lede" style="margin-top:24px;">For each inquiry, Split Rock Drilling reviews the project location, access route, ground conditions, geothermal or water well drilling scope, timing needs, and safety expectations before confirming how the work should be approached.</p>
+
+        <div style="margin-top:36px; display:flex; flex-direction:column; gap:0; border-top:1px solid var(--rule);">
+          <div style="display:grid; grid-template-columns: 180px 1fr; gap:24px; padding:18px 0; border-bottom:1px solid var(--rule);">
+            <span class="mono" style="color:var(--steel-500);">01 · Location</span>
+            <span>Project address, site context, nearest community.</span>
+          </div>
+          <div style="display:grid; grid-template-columns: 180px 1fr; gap:24px; padding:18px 0; border-bottom:1px solid var(--rule);">
+            <span class="mono" style="color:var(--steel-500);">02 · Access</span>
+            <span>Route in, road conditions, equipment-movement requirements.</span>
+          </div>
+          <div style="display:grid; grid-template-columns: 180px 1fr; gap:24px; padding:18px 0; border-bottom:1px solid var(--rule);">
+            <span class="mono" style="color:var(--steel-500);">03 · Ground</span>
+            <span>Known ground conditions, terrain, and site-specific considerations.</span>
+          </div>
+          <div style="display:grid; grid-template-columns: 180px 1fr; gap:24px; padding:18px 0; border-bottom:1px solid var(--rule);">
+            <span class="mono" style="color:var(--steel-500);">04 · Scope</span>
+            <span>Geothermal or water well drilling scope and project deliverables.</span>
+          </div>
+          <div style="display:grid; grid-template-columns: 180px 1fr; gap:24px; padding:18px 0; border-bottom:1px solid var(--rule);">
+            <span class="mono" style="color:var(--steel-500);">05 · Timing</span>
+            <span>Target schedule and seasonal considerations.</span>
+          </div>
+          <div style="display:grid; grid-template-columns: 180px 1fr; gap:24px; padding:18px 0;">
+            <span class="mono" style="color:var(--steel-500);">06 · Safety</span>
+            <span>Site safety expectations and any client safety program.</span>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <div style="aspect-ratio: 4 / 5; position:relative; overflow:hidden; border:1px solid var(--rule);">
+          <img src="assets/remote-site-trailer.webp" alt="Split Rock Drilling MI8 rig and Triumph trailer on a Northern Ontario site" style="width:100%; height:100%; object-fit:cover; display:block;" />
+          <div style="position:absolute; left:12px; bottom:12px; font-family:var(--mono); font-size:10px; letter-spacing:.16em; text-transform:uppercase; color:#fff; background:rgba(14,16,19,0.72); padding:6px 10px;">On site · rig + trailer</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-banner">
+  <div class="container cta-banner__inner">
+    <div>
+      <span class="mono" style="opacity:.7;">— Scope, site, schedule</span>
+      <h2 style="margin-top:14px;">Have a project<br/>to talk through?</h2>
+    </div>
+    <div class="cta-banner__actions">
+      <a class="btn btn--on-red" href="contact.html">Request a Quote <i class="arrow"></i></a>
+      <a class="btn btn--ghost-on-red" href="tel:7052880102">705 · 288 · 0102</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="site-footer__grid">
+      <div class="site-footer__brand">
+        <div class="brand">
+          <span class="brand__mark"><img src="assets/logo.jpg" alt="" /></span>
+          <span class="brand__text">
+            <span class="brand__name">Split Rock Drilling</span>
+            <span class="brand__sub">INC. · TIMMINS, ONTARIO</span>
+          </span>
+        </div>
+        <p class="site-footer__about">Licensed &amp; insured water well and geothermal drilling based in Timmins, Ontario. Owner-operated by Greg Martel — 15+ years' experience, every job done in-house.</p>
+        <div style="display:flex; gap:10px; margin-top:20px;">
+          <a href="https://www.facebook.com/profile.php?id=61587663734061" target="_blank" rel="noopener" aria-label="Facebook" style="width:40px; height:40px; border:1px solid var(--rule-dark); display:grid; place-items:center; font-family:var(--display); font-size:13px; letter-spacing:.06em;">FB</a>
+          <a href="https://www.linkedin.com/in/greg-martel-928443247/" target="_blank" rel="noopener" aria-label="LinkedIn" style="width:40px; height:40px; border:1px solid var(--rule-dark); display:grid; place-items:center; font-family:var(--display); font-size:13px; letter-spacing:.06em;">IN</a>
+        </div>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="equipment.html">Equipment</a></li>
+          <li><a href="resources.html">Resources</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="services.html#water-wells">Water well drilling</a></li>
+          <li><a href="services.html#pumps">Pumps &amp; service</a></li>
+          <li><a href="services.html#maintenance">Well maintenance</a></li>
+          <li><a href="services.html#decommissioning">Decommissioning</a></li>
+          <li><a href="services.html#geothermal">Geothermal</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <address class="site-footer__contact">
+          PO Box 513, Stn Main<br/>
+          Timmins, Ontario<br/>
+          P4N 7E7, Canada
+          <strong><a href="tel:7052880102">705 · 288 · 0102</a></strong>
+          <a href="mailto:gmartel@splitrockdrilling.com" style="color:rgba(244,242,238,0.78); display:block; margin-top:12px;">gmartel@splitrockdrilling.com</a>
+        </address>
+      </div>
+    </div>
+    <div class="site-footer__base">
+      <span>© 2026 Split Rock Drilling Inc. — All rights reserved.</span>
+      <span>Greg Martel · Owner / Operator</span>
+    </div>
+  </div>
+</footer>
+
+<script src="enhance.js" defer></script>
+</body>
+</html>

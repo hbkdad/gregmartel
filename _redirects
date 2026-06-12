@@ -1,0 +1,21 @@
+# Clean URLs — /about → /about.html, etc.
+/about         /about.html         200
+/services      /services.html      200
+/equipment     /equipment.html     200
+/resources     /resources.html     200
+/faq           /resources.html     200
+/contact       /contact.html       200
+
+# Common alternate paths
+/home          /                   301
+/index         /                   301
+/quote         /contact.html       301
+/get-a-quote   /contact.html       301
+/services/*    /services.html      301
+
+# Hide the archive folder
+/_archive/*    /404.html           404
+/Home%20v1*    /404.html           404
+
+# 404 fallback (Netlify auto-uses /404.html, this is explicit)
+/*             /404.html           404

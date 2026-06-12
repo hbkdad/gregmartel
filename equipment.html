@@ -1,0 +1,520 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Equipment — Split Rock Drilling Inc.</title>
+<meta name="description" content="Tracked drilling equipment configured for geothermal, water well, and field-support work across Northern Ontario." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+<style>
+  .equip-hero {
+    background: var(--ink);
+    color: var(--bg);
+    position: relative;
+    overflow: hidden;
+  }
+  .equip-hero__inner {
+    display: grid;
+    grid-template-columns: 1.1fr 1fr;
+    gap: 0;
+    align-items: stretch;
+  }
+  .equip-hero__media {
+    position: relative;
+    min-height: 640px;
+    background: #0a0c0f;
+  }
+  .equip-hero__media img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .equip-hero__media::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, rgba(14,16,19,0) 50%, rgba(14,16,19,0.4) 100%);
+  }
+  .equip-hero__corner {
+    position: absolute;
+    z-index: 2;
+    top: 24px;
+    left: 24px;
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--bg);
+    background: rgba(14,16,19,0.7);
+    padding: 8px 14px;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .equip-hero__corner i {
+    width: 8px; height: 8px; background: var(--red); display:inline-block;
+  }
+  .equip-hero__panel {
+    padding: clamp(56px, 6vw, 88px) clamp(40px, 4vw, 64px);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 22px;
+    border-left: 1px solid var(--rule-dark);
+  }
+  .equip-hero__spec {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0;
+    border-top: 1px solid var(--rule-dark);
+    margin-top: 16px;
+  }
+  .equip-hero__spec > div {
+    padding: 18px 0;
+    border-bottom: 1px solid var(--rule-dark);
+  }
+  .equip-hero__spec > div:nth-child(odd) { padding-right: 24px; }
+  .equip-hero__spec > div:nth-child(even) { border-left: 1px solid var(--rule-dark); padding-left: 24px; }
+  .equip-hero__spec .lbl {
+    font-family: var(--mono);
+    font-size: 10px;
+    color: var(--steel-300);
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    margin-bottom: 6px;
+  }
+  .equip-hero__spec .val {
+    font-family: var(--display);
+    font-size: 18px;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: #fff;
+  }
+  @media (max-width: 1024px) {
+    .equip-hero__inner { grid-template-columns: 1fr; }
+    .equip-hero__media { min-height: 380px; }
+    .equip-hero__panel { border-left: none; border-top: 1px solid var(--rule-dark); }
+  }
+  .spec-table {
+    display: grid;
+    grid-template-columns: 1fr;
+    border-top: 1px solid var(--rule);
+  }
+  .spec-table .row {
+    display: grid;
+    grid-template-columns: 280px 1fr 1fr;
+    gap: 24px;
+    padding: 20px 0;
+    border-bottom: 1px solid var(--rule);
+    align-items: baseline;
+  }
+  .spec-table .row .lbl {
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--steel-500);
+  }
+  .spec-table .row .val {
+    font-family: var(--display);
+    font-size: 18px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .spec-table .row .note {
+    font-size: 14px;
+    color: var(--steel-700);
+  }
+  @media (max-width: 720px) {
+    .spec-table .row {
+      grid-template-columns: 1fr;
+      gap: 6px;
+    }
+  }
+</style>
+</head>
+<body data-screen-label="Equipment">
+
+<div class="progressbar" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="site-header__top">
+    <div class="container site-header__top-inner">
+      <div class="site-header__top-left">
+        <span><i class="dot"></i> Licensed &amp; insured well drilling — Timmins &amp; Northern Ontario</span>
+        <span>Timmins, ON · P4N 7E7</span>
+      </div>
+      <div class="site-header__top-right">
+        <span>Owner / Operator · Greg Martel</span>
+      </div>
+    </div>
+  </div>
+  <div class="container site-header__main">
+    <a class="brand" href="index.html" aria-label="Split Rock Drilling Inc.">
+      <span class="brand__mark"><img src="assets/logo.jpg" alt="" /></span>
+      <span class="brand__text">
+        <span class="brand__name">Split Rock Drilling</span>
+        <span class="brand__sub">INC. · TIMMINS, ONTARIO</span>
+      </span>
+    </a>
+    <nav class="site-nav" id="site-nav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="equipment.html" class="is-active">Equipment</a>
+      <a href="resources.html">Resources</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="site-header__cta">
+      <div class="phone-block">
+        <span class="phone-block__label">Direct Line</span>
+        <a class="phone-block__num" href="tel:7052880102">705 · 288 · 0102</a>
+      </div>
+      <a class="btn btn--primary btn--magnetic" href="contact.html">Request a Quote <i class="arrow"></i></a>
+      <button class="nav-toggle" aria-label="Menu" onclick="document.getElementById('site-nav').classList.toggle('is-open')"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<!-- PAGE HEAD -->
+<section class="pagehead">
+  <div class="container">
+    <div class="pagehead__inner">
+      <div>
+        <div class="breadcrumbs"><a href="index.html">Split Rock</a> <span>/</span> Equipment</div>
+        <span class="eyebrow eyebrow--light">04 — Fleet</span>
+        <h1 class="pagehead__title" style="margin-top:24px;" data-reveal-mask><span data-mask>Tracked drilling<br/>equipment for<br/>varied conditions.</span></h1>
+      </div>
+      <div class="pagehead__lede">
+        <p>Our newest drill is Italian-engineered for tight access — a compact tracked rig with the drilling power of a full-size truck-mounted machine. It reaches sites a big rig can't, without giving up capability.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EQUIP HERO -->
+<section class="equip-hero">
+  <div class="equip-hero__inner">
+    <div class="equip-hero__media">
+      <div class="equip-hero__corner"><i></i> NEW · COMPACT RIG</div>
+      <img src="assets/drill-rig.webp" alt="Split Rock Drilling compact tracked drill rig" />
+    </div>
+    <div class="equip-hero__panel">
+      <span class="mono" style="color:var(--steel-300);">FLEET · NEW UNIT</span>
+      <h2 style="color:#fff;">Compact Drill.<br/>Big-Rig Power.</h2>
+      <p style="color:rgba(244,242,238,0.78); font-size:17px; line-height:1.55;">Our Massenza MI8 is Italian-engineered for tight-access sites — the footprint of a compact machine with the capability of a big truck-mounted rig. It reaches backyards, tight lots, and laneways a full-size truck rig simply can’t, without giving up drilling power.</p>
+      <div class="equip-hero__spec">
+        <div>
+          <div class="lbl">Type</div>
+          <div class="val">Compact Tracked</div>
+        </div>
+        <div>
+          <div class="lbl">Make</div>
+          <div class="val">Massenza MI8</div>
+        </div>
+        <div>
+          <div class="lbl">Power</div>
+          <div class="val">Big-Rig Class</div>
+        </div>
+        <div>
+          <div class="lbl">Access</div>
+          <div class="val">Tight Sites</div>
+        </div>
+        <div>
+          <div class="lbl">Application</div>
+          <div class="val">Wells · Geothermal</div>
+        </div>
+        <div>
+          <div class="lbl">Status</div>
+          <div class="val" style="color:var(--red);">New to Fleet</div>
+        </div>
+      </div>
+      <div style="display:flex; gap:12px; margin-top:12px;">
+        <a class="btn btn--primary" href="contact.html">Discuss Your Site <i class="arrow"></i></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DETAILED SPEC + CAPABILITY -->
+<section class="section section--paper">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-head__left">
+        <span class="eyebrow">01 / Configuration</span>
+        <h2>Equipment built<br/>for site reality.</h2>
+      </div>
+      <div class="section-head__right">
+        <p>Specific configurations vary by project. The summary below reflects standard operating parameters of the active platform — project-specific requirements are confirmed during the initial site discussion.</p>
+      </div>
+    </div>
+
+    <div style="display:grid; grid-template-columns: 1.4fr 1fr; gap:48px; align-items:start;">
+      <div class="spec-table">
+        <div class="row">
+          <span class="lbl">Platform Type</span>
+          <span class="val">Massenza MI8</span>
+          <span class="note">Italian-engineered compact tracked rig — a small footprint that still sets up stable on uneven, soft, and varied ground.</span>
+        </div>
+        <div class="row">
+          <span class="lbl">Power Unit</span>
+          <span class="val">Onboard diesel engine</span>
+          <span class="note">Self-contained power delivery — no external power required on remote or rural sites.</span>
+        </div>
+        <div class="row">
+          <span class="lbl">Feed System</span>
+          <span class="val">Hydraulic feed</span>
+          <span class="note">Variable feed-rate control to match ground conditions and target depth.</span>
+        </div>
+        <div class="row">
+          <span class="lbl">Mast Configuration</span>
+          <span class="val">Articulated · adjustable</span>
+          <span class="note">Configurable for the bore work required by geothermal and water well projects.</span>
+        </div>
+        <div class="row">
+          <span class="lbl">Hydraulic System</span>
+          <span class="val">High-pressure circuit</span>
+          <span class="note">Powers rotation, feed, jacking and ancillary functions from a single integrated unit.</span>
+        </div>
+        <div class="row">
+          <span class="lbl">Stabilization</span>
+          <span class="val">Four-point hydraulic jacks</span>
+          <span class="note">Level and stable setup across uneven ground and prepared pads.</span>
+        </div>
+        <div class="row">
+          <span class="lbl">Applications</span>
+          <span class="val">Geothermal · Water Wells</span>
+          <span class="note">Geothermal loop work, water well drilling, and supporting field operations.</span>
+        </div>
+        <div class="row">
+          <span class="lbl">Transport</span>
+          <span class="val">Float-mobilized</span>
+          <span class="note">Compact footprint suited to standard heavy-haul mobilization across the corridor.</span>
+        </div>
+      </div>
+
+      <div style="display:flex; flex-direction:column; gap:24px;">
+        <div style="background:var(--bg-alt); padding:32px; border:1px solid var(--rule);">
+          <span class="mono" style="color:var(--red);">CAPABILITY · 01</span>
+          <h3 style="margin-top:12px;">Reaches tight<br/>spaces a truck can't</h3>
+          <p style="color:var(--steel-700); margin-top:12px; font-size:14px;">The compact tracked footprint fits through gates, down laneways, and into backyards — ideal for residential lots and developed properties where a truck-mounted rig has no room.</p>
+        </div>
+        <div style="background:var(--bg-alt); padding:32px; border:1px solid var(--rule);">
+          <span class="mono" style="color:var(--red);">CAPABILITY · 02</span>
+          <h3 style="margin-top:12px;">Adaptable to<br/>ground conditions</h3>
+          <p style="color:var(--steel-700); margin-top:12px; font-size:14px;">Hydraulic feed-rate control adapts to overburden, transitional ground and competent rock without re-rigging.</p>
+        </div>
+        <div style="background:var(--bg-alt); padding:32px; border:1px solid var(--rule);">
+          <span class="mono" style="color:var(--red);">CAPABILITY · 03</span>
+          <h3 style="margin-top:12px;">Self-contained<br/>on remote sites</h3>
+          <p style="color:var(--steel-700); margin-top:12px; font-size:14px;">Integrated power and hydraulics let the rig operate on remote and rural pads without supporting infrastructure.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ADVANTAGES -->
+<section class="section section--steel">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-head__left">
+        <span class="eyebrow">02 / Operational Advantages</span>
+        <h2>What this platform<br/>brings to a project.</h2>
+      </div>
+      <div class="section-head__right">
+        <p>Equipment selection isn't a spec sheet — it's how a rig performs across the realities of a Northern Ontario site. Here's where this platform earns its place.</p>
+      </div>
+    </div>
+
+    <div class="cap-grid">
+      <div class="cap">
+        <span class="cap__num">/ A · 01</span>
+        <span class="cap__title">Stable on<br/>Uneven Ground</span>
+        <p class="cap__body">Hydraulic jacks and a low centre of gravity mean reliable setup on rural pads, prepared sites, and frozen winter ground.</p>
+        <span class="cap__tag">— Setup speed</span>
+      </div>
+      <div class="cap">
+        <span class="cap__num">/ A · 02</span>
+        <span class="cap__title">Operator-<br/>Friendly Controls</span>
+        <p class="cap__body">Controls grouped at the operator station support consistent cycle times on geothermal loop and water well programs.</p>
+        <span class="cap__tag">— Field efficiency</span>
+      </div>
+      <div class="cap">
+        <span class="cap__num">/ A · 03</span>
+        <span class="cap__title">Low Mobilization<br/>Overhead</span>
+        <p class="cap__body">Compact, float-friendly footprint keeps haul logistics simple and unlocks sites with constrained access roads.</p>
+        <span class="cap__tag">— Logistics</span>
+      </div>
+      <div class="cap">
+        <span class="cap__num">/ A · 04</span>
+        <span class="cap__title">Service-<br/>Conscious Design</span>
+        <p class="cap__body">Open access to service points and a documented maintenance schedule keep the rig in the ground, not in the shop.</p>
+        <span class="cap__tag">— Uptime</span>
+      </div>
+      <div class="cap">
+        <span class="cap__num">/ A · 05</span>
+        <span class="cap__title">All-Season<br/>Capable</span>
+        <p class="cap__body">Cold-start procedures, fluid management and winterization built into the field operating procedure.</p>
+        <span class="cap__tag">— Sub-arctic ops</span>
+      </div>
+      <div class="cap">
+        <span class="cap__num">/ A · 06</span>
+        <span class="cap__title">Field-Replaceable<br/>Spares</span>
+        <p class="cap__body">Critical wear items and consumables travel with the crew — common failures don't turn into lost days.</p>
+        <span class="cap__tag">— Self-sufficiency</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="section section--paper">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-head__left">
+        <span class="eyebrow">03 / Gallery</span>
+        <h2>Equipment<br/>in the field.</h2>
+      </div>
+      <div class="section-head__right">
+        <p>A working photo set from active and recent setups. Updated as the field calendar allows — the rig is generally on a job somewhere, not in the yard for a photo shoot.</p>
+      </div>
+    </div>
+
+    <div style="display:grid; grid-template-columns: 2fr 1fr 1fr; grid-template-rows: 1fr 1fr; gap:16px; min-height:560px;">
+      <div style="grid-row: 1 / 3; position:relative; overflow:hidden;">
+        <img src="assets/drill-rig.webp" alt="Drill rig — primary view" style="width:100%; height:100%; object-fit:cover; display:block;" />
+        <div style="position:absolute; left:16px; bottom:16px; font-family:var(--mono); font-size:11px; letter-spacing:.18em; text-transform:uppercase; color:#fff; background:rgba(14,16,19,0.7); padding:8px 12px;">MASSENZA MI8 · PRIMARY</div>
+      </div>
+            <div style="position:relative; overflow:hidden; border:1px solid var(--rule);">
+          <img src="assets/rig-branding-closeup.webp" alt="Split Rock Drilling branding on the MI8 rig" style="width:100%; height:100%; object-fit:cover; display:block;" />
+          <div style="position:absolute; left:12px; bottom:12px; font-family:var(--mono); font-size:10px; letter-spacing:.16em; text-transform:uppercase; color:#fff; background:rgba(14,16,19,0.72); padding:6px 10px;">Split Rock · MI8</div>
+        </div>
+            <div style="position:relative; overflow:hidden; border:1px solid var(--rule);">
+          <img src="assets/drill-head-detail.webp" alt="Hydraulic rotary drill head detail" style="width:100%; height:100%; object-fit:cover; display:block;" />
+          <div style="position:absolute; left:12px; bottom:12px; font-family:var(--mono); font-size:10px; letter-spacing:.16em; text-transform:uppercase; color:#fff; background:rgba(14,16,19,0.72); padding:6px 10px;">Rotary head</div>
+        </div>
+            <div style="position:relative; overflow:hidden; border:1px solid var(--rule);">
+          <img src="assets/winter-field-setup.webp" alt="Split Rock Drilling rig set up on a winter site" style="width:100%; height:100%; object-fit:cover; display:block;" />
+          <div style="position:absolute; left:12px; bottom:12px; font-family:var(--mono); font-size:10px; letter-spacing:.16em; text-transform:uppercase; color:#fff; background:rgba(14,16,19,0.72); padding:6px 10px;">Winter setup</div>
+        </div>
+            <div style="position:relative; overflow:hidden; border:1px solid var(--rule);">
+          <img src="assets/remote-site-trailer.webp" alt="MI8 rig with Triumph trailer on site" style="width:100%; height:100%; object-fit:cover; display:block;" />
+          <div style="position:absolute; left:12px; bottom:12px; font-family:var(--mono); font-size:10px; letter-spacing:.16em; text-transform:uppercase; color:#fff; background:rgba(14,16,19,0.72); padding:6px 10px;">Site + trailer</div>
+        </div>
+    </div>
+  </div>
+</section>
+
+<!-- SUPPORT SETUP -->
+<section class="section section--dark">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-head__left">
+        <span class="eyebrow eyebrow--light">04 / Support Setup</span>
+        <h2 style="color:#fff;">A complete field<br/>setup, not just a rig.</h2>
+      </div>
+      <div class="section-head__right" style="color:rgba(244,242,238,0.78);">
+        <p>Drilling work requires more than the rig itself. Split Rock keeps the supporting setup organized so field days run cleanly — from mobilization through demobilization.</p>
+      </div>
+    </div>
+
+    <div style="display:grid; grid-template-columns: 1fr 1fr 1fr; gap:0; border:1px solid var(--rule-dark); background:var(--ink-2);">
+      <div style="padding:36px 28px; border-right:1px solid var(--rule-dark); display:flex; flex-direction:column; gap:14px;">
+        <span class="mono" style="color:var(--red);">SUPPORT · 01</span>
+        <h3 style="color:#fff;">Support<br/>Trailer</h3>
+        <p style="color:rgba(244,242,238,0.7); font-size:14px;">On-site support for parts, consumables, and operating supplies — keeps the rig productive across longer setups.</p>
+      </div>
+      <div style="padding:36px 28px; border-right:1px solid var(--rule-dark); display:flex; flex-direction:column; gap:14px;">
+        <span class="mono" style="color:var(--red);">SUPPORT · 02</span>
+        <h3 style="color:#fff;">Field<br/>Spares</h3>
+        <p style="color:rgba(244,242,238,0.7); font-size:14px;">Common wear items carried with the crew, so routine maintenance doesn't translate into lost field days.</p>
+      </div>
+      <div style="padding:36px 28px; display:flex; flex-direction:column; gap:14px;">
+        <span class="mono" style="color:var(--red);">SUPPORT · 03</span>
+        <h3 style="color:#fff;">Mobilization<br/>Logistics</h3>
+        <p style="color:rgba(244,242,238,0.7); font-size:14px;">Float coordination and access planning, organized before equipment leaves the yard.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-banner">
+  <div class="container cta-banner__inner">
+    <div>
+      <span class="mono" style="opacity:.7;">— Availability &amp; project fit</span>
+      <h2 style="margin-top:14px;">Let's see how the rig<br/>fits your project.</h2>
+    </div>
+    <div class="cta-banner__actions">
+      <a class="btn btn--on-red" href="contact.html">Discuss Availability <i class="arrow"></i></a>
+      <a class="btn btn--ghost-on-red" href="tel:7052880102">705 · 288 · 0102</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="site-footer__grid">
+      <div class="site-footer__brand">
+        <div class="brand">
+          <span class="brand__mark"><img src="assets/logo.jpg" alt="" /></span>
+          <span class="brand__text">
+            <span class="brand__name">Split Rock Drilling</span>
+            <span class="brand__sub">INC. · TIMMINS, ONTARIO</span>
+          </span>
+        </div>
+        <p class="site-footer__about">Licensed &amp; insured water well and geothermal drilling based in Timmins, Ontario. Owner-operated by Greg Martel — 15+ years' experience, every job done in-house.</p>
+        <div style="display:flex; gap:10px; margin-top:20px;">
+          <a href="https://www.facebook.com/profile.php?id=61587663734061" target="_blank" rel="noopener" aria-label="Facebook" style="width:40px; height:40px; border:1px solid var(--rule-dark); display:grid; place-items:center; font-family:var(--display); font-size:13px; letter-spacing:.06em;">FB</a>
+          <a href="https://www.linkedin.com/in/greg-martel-928443247/" target="_blank" rel="noopener" aria-label="LinkedIn" style="width:40px; height:40px; border:1px solid var(--rule-dark); display:grid; place-items:center; font-family:var(--display); font-size:13px; letter-spacing:.06em;">IN</a>
+        </div>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="equipment.html">Equipment</a></li>
+          <li><a href="resources.html">Resources</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="services.html#water-wells">Water well drilling</a></li>
+          <li><a href="services.html#pumps">Pumps &amp; service</a></li>
+          <li><a href="services.html#maintenance">Well maintenance</a></li>
+          <li><a href="services.html#decommissioning">Decommissioning</a></li>
+          <li><a href="services.html#geothermal">Geothermal</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <address class="site-footer__contact">
+          PO Box 513, Stn Main<br/>
+          Timmins, Ontario<br/>
+          P4N 7E7, Canada
+          <strong><a href="tel:7052880102">705 · 288 · 0102</a></strong>
+          <a href="mailto:gmartel@splitrockdrilling.com" style="color:rgba(244,242,238,0.78); display:block; margin-top:12px;">gmartel@splitrockdrilling.com</a>
+        </address>
+      </div>
+    </div>
+    <div class="site-footer__base">
+      <span>© 2026 Split Rock Drilling Inc. — All rights reserved.</span>
+      <span>Greg Martel · Owner / Operator</span>
+    </div>
+  </div>
+</footer>
+
+<script src="enhance.js" defer></script>
+</body>
+</html>

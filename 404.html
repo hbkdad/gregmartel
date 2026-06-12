@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Page Not Found — Split Rock Drilling Inc.</title>
+<meta name="description" content="The page you're looking for doesn't exist. Return to Split Rock Drilling Inc." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/styles.css" />
+<style>
+  .nf {
+    background: var(--ink);
+    color: var(--bg);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+  }
+  .nf::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background:
+      radial-gradient(60% 80% at 80% 40%, rgba(200,22,29,0.18) 0%, transparent 60%),
+      linear-gradient(180deg, #0a0c0f 0%, #0e1013 100%);
+    z-index: -1;
+  }
+  .nf__grid {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    opacity: 0.4;
+    background-image:
+      linear-gradient(to right, rgba(244,242,238,0.05) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(244,242,238,0.05) 1px, transparent 1px);
+    background-size: 96px 96px;
+    mask-image: radial-gradient(circle at 50% 50%, black 0%, transparent 75%);
+  }
+  .nf__body {
+    flex: 1;
+    display: grid;
+    place-items: center;
+    padding: 80px 0 60px;
+  }
+  .nf__inner {
+    text-align: center;
+    max-width: 720px;
+  }
+  .nf__code {
+    font-family: var(--display);
+    font-weight: 600;
+    font-size: clamp(140px, 22vw, 320px);
+    line-height: 0.9;
+    letter-spacing: -0.02em;
+    color: var(--bg);
+    margin: 0;
+  }
+  .nf__code em {
+    font-style: normal;
+    color: var(--red);
+  }
+  .nf__title {
+    font-family: var(--display);
+    font-size: clamp(28px, 3vw, 44px);
+    text-transform: uppercase;
+    letter-spacing: 0.01em;
+    margin: 16px 0 0;
+  }
+  .nf__sub {
+    color: rgba(244,242,238,0.65);
+    font-size: 17px;
+    line-height: 1.55;
+    margin: 18px auto 0;
+    max-width: 52ch;
+  }
+  .nf__actions {
+    margin-top: 36px;
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  .nf__foot {
+    border-top: 1px solid var(--rule-dark);
+    padding: 20px 0;
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--steel-500);
+  }
+  .nf__foot-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 24px;
+    flex-wrap: wrap;
+  }
+</style>
+</head>
+<body data-screen-label="404">
+
+<section class="nf">
+  <div class="nf__grid"></div>
+
+  <div class="container" style="padding-top:32px; position:relative; z-index:2;">
+    <a class="brand" href="/" style="text-decoration:none;">
+      <span class="brand__mark"><img src="/assets/logo.jpg" alt="" /></span>
+      <span class="brand__text">
+        <span class="brand__name">Split Rock Drilling</span>
+        <span class="brand__sub">INC. · TIMMINS, ONTARIO</span>
+      </span>
+    </a>
+  </div>
+
+  <div class="container nf__body">
+    <div class="nf__inner">
+      <span class="mono" style="color:var(--steel-300);">— ERROR · NOT FOUND</span>
+      <h1 class="nf__code">4<em>0</em>4</h1>
+      <h2 class="nf__title">This page<br/>didn't break ground.</h2>
+      <p class="nf__sub">The address you're looking for isn't on the site — maybe a mistyped URL or a moved page. Head back to the main site or get in touch directly.</p>
+      <div class="nf__actions">
+        <a class="btn btn--primary" href="/">Back to Home <i class="arrow"></i></a>
+        <a class="btn btn--ghost-light" href="/contact.html">Contact Us <i class="arrow"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <div class="container nf__foot">
+    <div class="nf__foot-inner">
+      <span>© 2026 Split Rock Drilling Inc.</span>
+      <span>705 · 288 · 0102 — Timmins, Ontario</span>
+    </div>
+  </div>
+</section>
+
+</body>
+</html>
